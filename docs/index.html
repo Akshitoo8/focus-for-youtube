@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Focus for YouTube™ — Block Shorts, Home Feed &amp; Distractions</title>
+    <meta name="description" content="Block YouTube Shorts, Home Feed, Comments, Recommendations & Playables. Redirect YouTube to Subscriptions or any focus page.">
+    <style>
+        :root {
+            --bg: #ffffff;
+            --surface: #f7f7f8;
+            --text: #18181b;
+            --muted: #52525b;
+            --border: #e4e4e7;
+            --accent: #d9002c;
+            --accent-hover: #b80025;
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #141518;
+                --surface: #1e2025;
+                --text: #f4f4f5;
+                --muted: #a1a1aa;
+                --border: #2e3038;
+                --accent: #ff2e55;
+                --accent-hover: #e01e43;
+            }
+        }
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 880px;
+            margin: 0 auto;
+            padding: 48px 24px 64px;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 48px;
+        }
+        .badge {
+            display: inline-block;
+            font-size: 0.8rem;
+            font-weight: 600;
+            padding: 4px 12px;
+            border-radius: 999px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            color: var(--muted);
+            margin-bottom: 16px;
+        }
+        h1 {
+            font-size: clamp(2rem, 4vw, 2.75rem);
+            line-height: 1.15;
+            margin: 0 0 16px;
+            letter-spacing: -0.02em;
+        }
+        .subtitle {
+            font-size: 1.125rem;
+            color: var(--muted);
+            max-width: 620px;
+            margin: 0 auto 28px;
+        }
+        .cta {
+            display: inline-block;
+            background: var(--accent);
+            color: #fff;
+            text-decoration: none;
+            font-weight: 600;
+            padding: 14px 28px;
+            border-radius: 8px;
+            transition: background 0.15s ease;
+        }
+        .cta:hover { background: var(--accent-hover); }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 16px;
+            margin-bottom: 48px;
+        }
+        .card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 20px;
+        }
+        .card h2 {
+            font-size: 1.05rem;
+            margin: 0 0 8px;
+        }
+        .card p {
+            margin: 0;
+            font-size: 0.95rem;
+            color: var(--muted);
+        }
+        section {
+            margin-bottom: 36px;
+        }
+        h3 {
+            font-size: 1.2rem;
+            margin: 0 0 10px;
+        }
+        footer {
+            border-top: 1px solid var(--border);
+            padding-top: 24px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 12px;
+            font-size: 0.9rem;
+            color: var(--muted);
+        }
+        footer a {
+            color: var(--text);
+            text-decoration: none;
+        }
+        footer a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <header>
+        <div class="badge">Free Chrome Extension • Zero Data Collection</div>
+        <h1>Reclaim Your Focus on YouTube™</h1>
+        <p class="subtitle">
+            Block YouTube Shorts, Home Feed, Comments, Recommendations &amp; Playables.
+            Redirect YouTube straight to Subscriptions or any focus page you choose.
+        </p>
+        <a class="cta" href="https://chromewebstore.google.com/detail/focus-for-youtube/lfabolnaijljkeoleoecoalhfplhijcn" target="_blank" rel="noopener noreferrer">
+            Add to Chrome — Free
+        </a>
+    </header>
+
+    <div class="grid">
+        <div class="card">
+            <h2>Hide Distractions &amp; Feeds</h2>
+            <p>Hide Home Feed videos while keeping the search bar, plus Recommended sidebar videos, Comments, End Screens, and Shorts everywhere.</p>
+        </div>
+        <div class="card">
+            <h2>Block Entire Sections</h2>
+            <p>Remove sidebar links and automatically redirect away from Shorts, Home, Playables, Trending, Explore, Gaming, Live, and more.</p>
+        </div>
+        <div class="card">
+            <h2>Custom Default Page</h2>
+            <p>Set Subscriptions, Watch Later, or History as your default YouTube destination—and optionally redirect the YouTube logo there too.</p>
+        </div>
+        <div class="card">
+            <h2>Instant &amp; Flicker-Free</h2>
+            <p>Distractions stay hidden before the page flashes, and toggling any option applies immediately to open YouTube tabs.</p>
+        </div>
+    </div>
+
+    <section>
+        <h3>Privacy by Design</h3>
+        <p>
+            Focus for YouTube™ only runs on <code>www.youtube.com</code> and collects zero personal data, browsing history, or analytics.
+            Your preferences stay in your browser and sync only through your own Chrome profile if you use Chrome Sync.
+            Read our full <a href="privacy.html">Privacy Policy</a>.
+        </p>
+    </section>
+
+    <section id="support">
+        <h3>Support &amp; Feedback</h3>
+        <p>
+            Found a broken YouTube layout or have a feature request? Email
+            <a href="mailto:akshitvikram@gmail.com">akshitvikram@gmail.com</a>.
+        </p>
+    </section>
+
+    <footer>
+        <span>Focus for YouTube™ &copy; 2026 Akshit</span>
+        <div>
+            <a href="privacy.html">Privacy Policy</a> &middot;
+            <a href="https://chromewebstore.google.com/detail/focus-for-youtube/lfabolnaijljkeoleoecoalhfplhijcn" target="_blank" rel="noopener noreferrer">Chrome Web Store</a>
+        </div>
+    </footer>
+</div>
+</body>
+</html>

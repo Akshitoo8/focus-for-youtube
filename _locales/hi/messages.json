@@ -1,0 +1,10 @@
+{
+  "appName": {
+    "message": "Focus for YouTube™",
+    "description": "Extension name"
+  },
+  "appDesc": {
+    "message": "YouTube Shorts, होम फ़ीड, कमेंट और सुझाव ब्लॉक करें। YouTube को सब्सक्रिप्शन या अपनी फ़ोकस पेज पर रीडायरेक्ट करें।",
+    "description": "Extension short description (max 132 chars)"
+  }
+}

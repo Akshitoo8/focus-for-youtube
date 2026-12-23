@@ -1,0 +1,10 @@
+{
+  "appName": {
+    "message": "Focus for YouTube™",
+    "description": "Extension name"
+  },
+  "appDesc": {
+    "message": "Bloqueie YouTube Shorts, Feed Inicial, Comentários e Recomendações. Redirecione o YouTube para Inscrições ou outra página.",
+    "description": "Extension short description (max 132 chars)"
+  }
+}

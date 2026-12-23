@@ -1,0 +1,443 @@
+body {
+    font-family: sans-serif;
+    width: 300px;
+    padding: 20px;
+    transition: background-color 0.3s ease;
+    margin: 0;
+}
+
+:root {
+    --info-icon-bg-light: #fff;
+    --info-icon-color-light: #000;
+    --info-icon-bg-dark: #555;
+    --info-icon-color-dark: #fff;
+}
+
+.light-mode {
+    background-color: #fff;
+    color: #333;
+}
+
+.dark-mode {
+    background-color: #222325/*#282c34*/;
+    color: #eee;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+}
+
+h1 {
+    font-size: 1.5em;
+    margin: 0;
+}
+
+/* --- Switch Styles --- */
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 40px;
+    height: 20px;
+}
+
+/* Hide default checkbox */
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+    z-index: -1;
+    background-color: transparent;
+    border: none;
+    outline: none;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    transition: .4s;
+    border-radius: 20px;
+}
+
+#themeToggle:checked + .slider {
+    transform: rotate(180deg); /* Rotate the ENTIRE slider */
+}
+
+/* --- Default Knob Style (for all sliders) --- */
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 14px;
+    width: 14px;
+    left: 3px;
+    bottom: 3px;
+    background-color: white; /* Default white knob */
+    transition: .4s;
+    border-radius: 50%;
+}
+/* --- Different Knob Color for Non-Theme Toggles --- */
+.switch-container:has(> input:not(#themeToggle)) .slider:before {
+    background-color: #d9002c;  /* Knob color for other toggles */
+}
+
+.switch-container:has(> input:not(#themeToggle)) input:checked + .slider:before {
+    background-color: white; /* Change this to your desired color */
+}
+
+/* --- Theme Toggle Icon Styles (ONLY) --- */
+/* Default: Moon Icon */
+#themeToggle + .slider:before {
+    content: "🌙";
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    background-color: transparent;
+}
+
+/* Checked: Sun Icon */
+#themeToggle:checked + .slider:before {
+    content: "☀️";
+    transform: translateX(20px);
+}
+/* --- General Checked State --- */
+input:checked + .slider:before {
+    transform: translateX(20px);
+}
+
+input:focus-visible + .slider {
+    outline: 2px solid #2196F3;
+    outline-offset: 2px;
+}
+
+.switch-label {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    cursor: pointer;
+    width: 100%;
+}
+
+/* Container for the switch itself */
+.switch-container {
+    display: inline-block;
+    position: relative;
+    width: 40px;
+    height: 20px;
+
+}
+
+/* --- Collapsible Styles and Other Styles --- */
+/* ... (rest of your CSS remains unchanged) ... */
+.collapsible {
+    background-color: #eee;
+    color: #444;
+    cursor: pointer;
+    padding: 5px;
+    width: 100%;
+    border: none;
+    text-align: left;
+    outline: none;
+    font-size: 1em;
+    border-radius: 4px;
+    margin-bottom: 0;
+    display: flex;
+    align-items: center;
+}
+
+.active, .collapsible:hover {
+    background-color: #cbcbcb;
+}
+
+.content {
+    padding: 0 18px;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.2s ease-out;
+    background-color: transparent;
+    border: none;
+    border-radius: 0;
+    margin-bottom: 5px;
+}
+/* Nested styles */
+.nested-content {
+    padding-left: 20px;
+     padding-top: 10px;
+    border: none;
+    border-radius: 0;
+    background: none;
+    margin-bottom: 0;
+}
+
+.nested {
+    background-color: #f5f5f5;
+    border-bottom: 0px solid #ddd;
+    border-radius: 4px;
+    margin-bottom: 0;
+    padding-left: 18px;
+}
+/* --- Other Styles --- */
+.modern-select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background-color: #fff;
+    font-size: 0.9em;
+}
+
+.info-text {
+    font-size: 0.8em;
+    color: #777;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+#options, .non-collapsible-section {
+    margin-bottom: 15px;
+}
+
+fieldset {
+    border: 1px solid #ddd;
+    padding: 10px;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+
+legend {
+    font-size: 0.9em;
+    font-weight: bold;
+    padding: 0 5px;
+}
+
+#message{
+    margin: 5px;
+}
+
+/* Arrow Styles */
+.arrow {
+    display: inline-block;
+    width: 0;
+    height: 0;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-top: 6px solid #444;
+    margin-right: 8px;
+    transition: transform 0.2s ease;
+    transform: rotate(-90deg);
+}
+
+.collapsible.active .arrow {
+    transform: rotate(0deg);
+}
+/* --- Background Color Controls --- */
+
+/* 1. Theme Toggle (Night Mode) */
+
+/* Light Mode - OFF */
+.light-mode #themeToggle + .slider {
+    background-color: #000000;  /* <-- Change for Light Mode OFF */
+}
+
+/* Light Mode - ON */
+.light-mode #themeToggle:checked + .slider {
+    background-color: #d9002c; /* <-- Change for Light Mode ON */
+}
+
+/* Dark Mode - OFF */
+.dark-mode #themeToggle + .slider {
+    background-color: #444;  /* <-- Change for Dark Mode OFF */
+}
+
+/* Dark Mode - ON */
+.dark-mode #themeToggle:checked + .slider {
+    background-color: #779ECB; /* <-- Change for Dark Mode ON - Blue*/
+}
+
+
+/* 2. Other Toggles */
+
+/* Light Mode - OFF */
+.light-mode .switch-container:has(> input:not(#themeToggle)) .slider {
+    background-color: #eee;  /* <-- Change for Light Mode OFF */
+}
+
+/* Light Mode - ON */
+.light-mode .switch-container:has(> input:not(#themeToggle)) input:checked + .slider {
+    background-color: #d9002c; /* <-- Change for Light Mode ON */
+}
+
+/* Dark Mode - OFF */
+.dark-mode .switch-container:has(> input:not(#themeToggle)) .slider {
+    background-color: #333;  /* <-- Change for Dark Mode OFF */
+}
+
+/* Dark Mode - ON */
+.dark-mode .switch-container:has(> input:not(#themeToggle)) input:checked + .slider {
+    background-color: #d9002c; /* <-- Change for Dark Mode ON */
+}
+
+/* --- Dark mode colors --- */
+
+.dark-mode .nested {
+    background-color: #3a3d45; /* Darker nested background */
+}
+
+.dark-mode .collapsible {
+    /*background-color: #444;*/
+    background-color: #686868;
+    color: #eee;
+}
+
+.dark-mode .active, .dark-mode .collapsible:hover {
+    background-color: #686868;
+}
+
+.dark-mode .content {
+    background-color: transparent;
+}
+
+.dark-mode .modern-select {
+    background-color: #686868;
+    color: #eee;
+    border: 1px solid #555;
+}
+
+.dark-mode .switch-label {
+    color: #eee;
+}
+
+.dark-mode input:focus-visible + .slider {
+    outline-color: #eee;
+}
+
+.dark-mode .arrow{
+    border-top-color: #eee;
+}
+
+.dark-mode .collapsible.active .arrow {
+    border-top-color: #eee;
+}
+
+.label-wrapper {
+    align-items: center;  /* Vertically center the content */
+    position: relative; /*  Important for tooltip positioning */
+    margin-right: auto;
+}
+
+.info-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background-color: var(--info-icon-bg-light); /* Use variables */
+    color: var(--info-icon-color-light);          /* Use variables */
+    font-size: 12px;
+    cursor: help;
+}
+/* --- Info Icon Color Changes --- */
+
+.dark-mode .info-icon {
+    background-color: var(--info-icon-bg-dark);  /* Dark mode colors */
+    color: var(--info-icon-color-dark);          /* Dark mode colors */
+}
+
+.tooltip {
+    visibility: hidden; /* Hide by default */
+    opacity: 0;
+    position: absolute;
+    bottom: calc(100% + 5px); /* Position it above the label */
+    left: 0;           /*  Tooltip text */
+    background-color: #8a8a8a; /* Semi-transparent black */
+    color: #000;
+    padding: 5px;
+    border-radius: 4px;
+    min-width: 120px;
+    transition: opacity 0.3s ease, visibility 0.3s ease; /* Smooth transition */
+    z-index: 10;       /* Ensure tooltip is on top */
+    font-weight: lighter
+}
+
+/* Show tooltip on hover */
+.label-wrapper:hover .tooltip {
+    visibility: visible;
+    opacity: 1;
+}
+
+/* --- Subtle 14-Day Review Banner --- */
+.review-banner {
+    margin-top: 12px;
+    padding: 10px 12px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    background-color: #f7f7f8;
+    font-size: 0.8em;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.review-banner[hidden] {
+    display: none;
+}
+
+.review-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.review-actions a {
+    color: #d9002c;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.review-actions a:hover {
+    text-decoration: underline;
+}
+
+.dismiss-btn {
+    background: transparent;
+    border: none;
+    color: #777;
+    cursor: pointer;
+    font-size: 0.9em;
+    padding: 0;
+}
+
+.dismiss-btn:hover {
+    color: #333;
+}
+
+.dark-mode .review-banner {
+    background-color: #2c2e33;
+    border-color: #444;
+    color: #eee;
+}
+
+.dark-mode .review-actions a {
+    color: #ff6b81;
+}
+
+.dark-mode .dismiss-btn {
+    color: #aaa;
+}
+
+.dark-mode .dismiss-btn:hover {
+    color: #eee;
+}

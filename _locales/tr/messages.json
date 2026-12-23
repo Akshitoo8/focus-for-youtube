@@ -1,0 +1,10 @@
+{
+  "appName": {
+    "message": "Focus for YouTube™",
+    "description": "Extension name"
+  },
+  "appDesc": {
+    "message": "YouTube Shorts, Ana Sayfa, Yorumlar ve Önerileri engelleyin. YouTube'u Aboneliklere veya odak sayfanıza yönlendirin.",
+    "description": "Extension short description (max 132 chars)"
+  }
+}

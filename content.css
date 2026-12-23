@@ -1,0 +1,99 @@
+/* Focus for YouTube™ — CSS-first flicker-free hiding */
+
+/* --- Distraction & Feed Toggles (hiddenElements) --- */
+html[data-ffyt-hide-home-feed="1"] ytd-browse[page-subtype="home"] ytd-rich-grid-renderer,
+html[data-ffyt-hide-home-feed="1"] ytd-browse[page-subtype="home"] #primary #contents {
+    display: none !important;
+}
+
+html[data-ffyt-hide-recommendations="1"] ytd-watch-flexy #secondary #related,
+html[data-ffyt-hide-recommendations="1"] ytd-watch-flexy ytd-watch-next-secondary-results-renderer {
+    display: none !important;
+}
+
+html[data-ffyt-hide-comments="1"] ytd-watch-flexy ytd-comments#comments,
+html[data-ffyt-hide-comments="1"] #comments {
+    display: none !important;
+}
+
+html[data-ffyt-hide-end-screens="1"] .ytp-ce-element,
+html[data-ffyt-hide-end-screens="1"] .ytp-endscreen-content,
+html[data-ffyt-hide-end-screens="1"] .ytp-videowall-still,
+html[data-ffyt-hide-end-screens="1"] .ytp-cards-teaser,
+html[data-ffyt-hide-end-screens="1"] .ytp-autonav-endscreen-countdown-overlay {
+    display: none !important;
+}
+
+html[data-ffyt-hide-shorts="1"] ytd-reel-shelf-renderer,
+html[data-ffyt-hide-shorts="1"] ytd-rich-shelf-renderer[is-shorts],
+html[data-ffyt-hide-shorts="1"] ytd-rich-section-renderer:has(ytd-rich-shelf-renderer[is-shorts]),
+html[data-ffyt-hide-shorts="1"] ytd-rich-section-renderer:has(a[href^="/shorts"]),
+html[data-ffyt-hide-shorts="1"] grid-shelf-view-model:has(a[href^="/shorts"]),
+html[data-ffyt-hide-shorts="1"] ytd-video-renderer:has(a[href^="/shorts"]),
+html[data-ffyt-hide-shorts="1"] ytd-grid-video-renderer:has(a[href^="/shorts"]),
+html[data-ffyt-hide-shorts="1"] [data-ffyt-hidden="shorts"] {
+    display: none !important;
+}
+
+/* --- Blocked Page Sidebar Links & Shelves (blockedPages) --- */
+html[data-ffyt-block-home="1"] ytd-guide-entry-renderer:has(> a[href="/"]),
+html[data-ffyt-block-home="1"] ytd-mini-guide-entry-renderer:has(> a[href="/"]) {
+    display: none !important;
+}
+
+html[data-ffyt-block-shorts="1"] ytd-guide-entry-renderer:has(> a[title="Shorts"]),
+html[data-ffyt-block-shorts="1"] ytd-guide-entry-renderer:has(> a[href="/shorts"]),
+html[data-ffyt-block-shorts="1"] ytd-mini-guide-entry-renderer:has(> a[title="Shorts"]),
+html[data-ffyt-block-shorts="1"] ytd-mini-guide-entry-renderer:has(> a[href="/shorts"]) {
+    display: none !important;
+}
+
+html[data-ffyt-block-subscriptions="1"] ytd-guide-entry-renderer:has(> a[href="/feed/subscriptions"]),
+html[data-ffyt-block-subscriptions="1"] ytd-mini-guide-entry-renderer:has(> a[href="/feed/subscriptions"]) {
+    display: none !important;
+}
+
+html[data-ffyt-block-history="1"] ytd-guide-entry-renderer:has(> a[href="/feed/history"]),
+html[data-ffyt-block-history="1"] ytd-mini-guide-entry-renderer:has(> a[href="/feed/history"]) {
+    display: none !important;
+}
+
+html[data-ffyt-block-watch-later="1"] ytd-guide-entry-renderer:has(> a[href="/playlist?list=WL"]) {
+    display: none !important;
+}
+
+html[data-ffyt-block-playables="1"] ytd-guide-entry-renderer:has(> a[href="/playables"]),
+html[data-ffyt-block-playables="1"] ytd-rich-section-renderer:has(a[href*="/playables"]),
+html[data-ffyt-block-playables="1"] ytd-rich-shelf-renderer:has(a[href*="/playables"]),
+html[data-ffyt-block-playables="1"] [data-ffyt-hidden="playables"] {
+    display: none !important;
+}
+
+html[data-ffyt-block-trending="1"] ytd-guide-entry-renderer:has(> a[href="/feed/trending"]) {
+    display: none !important;
+}
+
+html[data-ffyt-block-music="1"] ytd-guide-entry-renderer:has(> a[href="/channel/UC-9-kyTW8ZkZNDHQJ6FgpwQ"]) {
+    display: none !important;
+}
+
+html[data-ffyt-block-gaming="1"] ytd-guide-entry-renderer:has(> a[href="/gaming"]) {
+    display: none !important;
+}
+
+html[data-ffyt-block-movies="1"] ytd-guide-entry-renderer:has(> a[href="/feed/storefront"]) {
+    display: none !important;
+}
+
+html[data-ffyt-block-live="1"] ytd-guide-entry-renderer:has(> a[href="/live"]),
+html[data-ffyt-block-live="1"] ytd-guide-entry-renderer:has(> a[href="/channel/UC4R8DWoMoI7CAwX8_LjQHig"]) {
+    display: none !important;
+}
+
+html[data-ffyt-block-sports="1"] ytd-guide-entry-renderer:has(> a[href="/channel/UCEgdi0XIXXZ-qJOFPf4JSKw"]) {
+    display: none !important;
+}
+
+html[data-ffyt-block-podcasts="1"] ytd-guide-entry-renderer:has(> a[href="/podcasts"]) {
+    display: none !important;
+}

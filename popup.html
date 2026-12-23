@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Focus for YouTube™</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="light-mode">
+
+<header>
+    <h1>Focus
+    <span class="info-text" style="font-size: 0.4em">for YouTube™</span>
+    </h1>
+    <div class="theme-toggle-container">
+        <label class="switch-label" for="themeToggle" title="Toggle Dark/Light Mode">
+            <span class="switch-container">
+                <input type="checkbox" id="themeToggle" style="display: none;">
+                <span class="slider round"></span>
+            </span>
+        </label>
+    </div>
+</header>
+<main>
+    <section id="options">
+        <div class="non-collapsible-section">
+            <label for="defaultPage">Default Page:</label>
+            <select id="defaultPage" class="modern-select">
+                <option value="home">Home</option>
+                <option value="subscriptions">Subscriptions</option>
+                <option value="history">History</option>
+                <option value="watchLater">Watch Later</option>
+                <option value="playables">Playables</option>
+                <option value="trending">Trending</option>
+                <option value="music">Music</option>
+                <option value="gaming">Gaming</option>
+                <option value="movies">Movies &amp; TV</option>
+                <option value="live">Live</option>
+                <option value="sports">Sports</option>
+                <option value="podcasts">Podcasts</option>
+            </select>
+        </div>
+
+        <fieldset id="hiddenElementsGroup">
+            <legend>Hide Distractions &amp; Feeds</legend>
+            <label class="switch-label" for="homeFeed">
+                <span>Home Feed Videos</span>
+                <span class="switch-container">
+                    <input type="checkbox" id="homeFeed">
+                    <span class="slider round"></span>
+                </span>
+            </label>
+            <label class="switch-label" for="recommendations">
+                <span>Recommended Sidebar (Up Next)</span>
+                <span class="switch-container">
+                    <input type="checkbox" id="recommendations">
+                    <span class="slider round"></span>
+                </span>
+            </label>
+            <label class="switch-label" for="comments">
+                <span>Comments</span>
+                <span class="switch-container">
+                    <input type="checkbox" id="comments">
+                    <span class="slider round"></span>
+                </span>
+            </label>
+            <label class="switch-label" for="endScreens">
+                <span>End Screens &amp; Cards</span>
+                <span class="switch-container">
+                    <input type="checkbox" id="endScreens">
+                    <span class="slider round"></span>
+                </span>
+            </label>
+            <label class="switch-label" for="shortsInSearch">
+                <span>Shorts Everywhere (Search &amp; Feeds)</span>
+                <span class="switch-container">
+                    <input type="checkbox" id="shortsInSearch">
+                    <span class="slider round"></span>
+                </span>
+            </label>
+        </fieldset>
+
+        <fieldset id="blockedPagesGroup">
+            <legend>Select Pages to Block
+                <span class="label-wrapper"></span>
+            </legend>
+
+            <div class="collapsible-group">
+                <button type="button" class="collapsible nested">
+                    <span class="arrow"></span> Main Pages
+                </button>
+                <div class="content nested-content">
+                    <label class="switch-label" for="home">
+                        <span>Home</span>
+                        <span class="switch-container">
+                            <input type="checkbox" id="home">
+                            <span class="slider round"></span>
+                        </span>
+                    </label>
+                    <label class="switch-label" for="subscriptions">
+                        <span>Subscriptions</span>
+                        <span class="switch-container">
+                            <input type="checkbox" id="subscriptions">
+                            <span class="slider round"></span>
+                        </span>
+                    </label>
+                    <label class="switch-label" for="history">
+                        <span>History</span>
+                        <span class="switch-container">
+                            <input type="checkbox" id="history">
+                            <span class="slider round"></span>
+                        </span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="collapsible-group">
+                <button type="button" class="collapsible nested">
+                    <span class="arrow"></span> Other Pages
+                </button>
+                <div class="content nested-content">
+                    <label class="switch-label" for="shorts">
+                        <span>Shorts</span>
+                        <span class="switch-container">
+                            <input type="checkbox" id="shorts">
+                            <span class="slider round"></span>
+                        </span>
+                    </label>
+                    <label class="switch-label" for="watchLater">
+                        <span>Watch Later</span>
+                        <span class="switch-container">
+                            <input type="checkbox" id="watchLater">
+                            <span class="slider round"></span>
+                        </span>
+                    </label>
+                    <label class="switch-label" for="playables">
+                        <span>Playables</span>
+                        <span class="switch-container">
+                            <input type="checkbox" id="playables">
+                            <span class="slider round"></span>
+                        </span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="collapsible-group">
+                <button type="button" class="collapsible nested">
+                    <span class="arrow"></span> Explore Pages
+                </button>
+                <div class="content nested-content">
+                    <label class="switch-label" for="trending">
+                        <span>Trending</span>
+                        <span class="switch-container">
+                            <input type="checkbox" id="trending">
+                            <span class="slider round"></span>
+                        </span>
+                    </label>
+                    <label class="switch-label" for="music">
+                        <span>Music</span>
+                        <span class="switch-container">
+                            <input type="checkbox" id="music">
+                            <span class="slider round"></span>
+                        </span>
+                    </label>
+                    <label class="switch-label" for="gaming">
+                        <span>Gaming</span>
+                        <span class="switch-container">
+                            <input type="checkbox" id="gaming">
+                            <span class="slider round"></span>
+                        </span>
+                    </label>
+                    <label class="switch-label" for="movies">
+                        <span>Movies &amp; TV</span>
+                        <span class="switch-container">
+                            <input type="checkbox" id="movies">
+                            <span class="slider round"></span>
+                        </span>
+                    </label>
+                    <label class="switch-label" for="live">
+                        <span>Live</span>
+                        <span class="switch-container">
+                            <input type="checkbox" id="live">
+                            <span class="slider round"></span>
+                        </span>
+                    </label>
+                    <label class="switch-label" for="sports">
+                        <span>Sports</span>
+                        <span class="switch-container">
+                            <input type="checkbox" id="sports">
+                            <span class="slider round"></span>
+                        </span>
+                    </label>
+                    <label class="switch-label" for="podcasts">
+                        <span>Podcasts</span>
+                        <span class="switch-container">
+                            <input type="checkbox" id="podcasts">
+                            <span class="slider round"></span>
+                        </span>
+                    </label>
+                </div>
+            </div>
+        </fieldset>
+
+        <div class="non-collapsible-section">
+            <label class="switch-label" for="logoRedirect">
+                <span>YouTube logo redirects to default page</span>
+                <span class="switch-container">
+                  <input type="checkbox" id="logoRedirect">
+                  <span class="slider round"></span>
+                </span>
+            </label>
+        </div>
+    </section>
+    <div id="message" style="color: red;"></div>
+    <p class="info-text">Changes apply immediately to open YouTube tabs.</p>
+
+    <div id="reviewBanner" class="review-banner" hidden>
+        <span class="review-text">Finding Focus for YouTube™ helpful?</span>
+        <div class="review-actions">
+            <a id="reviewLink" href="https://chromewebstore.google.com/detail/focus-for-youtube/lfabolnaijljkeoleoecoalhfplhijcn/reviews" target="_blank" rel="noopener noreferrer">Leave a rating</a>
+            <button type="button" id="dismissReview" class="dismiss-btn" aria-label="Dismiss review prompt">Dismiss</button>
+        </div>
+    </div>
+</main>
+
+<script src="popup.js"></script>
+</body>
+</html>

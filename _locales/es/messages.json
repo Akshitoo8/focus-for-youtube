@@ -1,0 +1,10 @@
+{
+  "appName": {
+    "message": "Focus for YouTube™",
+    "description": "Extension name"
+  },
+  "appDesc": {
+    "message": "Bloquea YouTube Shorts, Inicio, Comentarios y Recomendaciones. Redirige YouTube a Suscripciones o a tu página de enfoque.",
+    "description": "Extension short description (max 132 chars)"
+  }
+}
