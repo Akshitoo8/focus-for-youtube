@@ -107,9 +107,9 @@ Version 1.1.0 — Added instant toggles for Home Feed Videos, Recommended Sideba
 
 ## Privacy Policy & URLs
 
-* **Privacy Policy URL [REQUIRED]:** `https://<github-username>.github.io/<repo>/privacy.html` *(source ready at `docs/privacy.html`)*
-* **Homepage / Official URL [RECOMMENDED]:** `https://<github-username>.github.io/<repo>/` *(source ready at `docs/index.html`)*
-* **Support URL:** `https://<github-username>.github.io/<repo>/#support` (or GitHub Issues)
+* **Privacy Policy URL [REQUIRED]:** `https://akshitoo8.github.io/focus-for-youtube/privacy.html` *(source at `docs/privacy.html`)*
+* **Homepage / Official URL [RECOMMENDED]:** `https://akshitoo8.github.io/focus-for-youtube/` *(source at `docs/index.html`)*
+* **Support URL:** `https://github.com/Akshitoo8/focus-for-youtube/issues` (or `https://akshitoo8.github.io/focus-for-youtube/#support`)
 
 ---
 
